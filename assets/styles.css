@@ -1,0 +1,193 @@
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    margin: 0;
+    background: #f7f9fc;
+    color: #222;
+    --primary: #009688;
+    --primary-dark: #00796b;
+    --accent: #ff9800;
+    --accent-dark: #f57c00;
+    --card-bg: #fff;
+    --card-hover-bg: #e0f7fa;
+    --shadow: rgba(0, 150, 136, 0.15);
+}
+.header {
+    text-align: center;
+    padding: 2rem 1rem 1rem 1rem;
+    background: var(--card-bg);
+    box-shadow: 0 2px 8px var(--shadow);
+}
+.header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+.subtitle {
+    font-size: 1.2rem;
+    color: #666;
+}
+.services-section {
+    padding: 2rem 1rem;
+}
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.service-card {
+    background: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    padding: 2rem 1.5rem;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+    cursor: pointer;
+    position: relative;
+    min-height: 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.card-icon {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+    transition: transform 0.3s, color 0.3s;
+}
+.service-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 8px 32px var(--shadow);
+    background: var(--card-hover-bg);
+}
+.service-card:hover .card-icon {
+    color: var(--accent);
+}
+.service-card:hover .card-icon {
+    transform: scale(1.15) rotate(-8deg);
+}
+.learn-more {
+    margin-top: 1rem;
+    padding: 0.5rem 1.2rem;
+    border: none;
+    border-radius: 2rem;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 2px 8px var(--shadow);
+    transition: background 0.3s;
+}
+.learn-more:hover {
+    background: var(--accent-dark);
+}
+.testimonials-section {
+    max-width: 700px;
+    margin: 2rem auto;
+    text-align: center;
+    font-style: italic;
+    color: #444;
+}
+.testimonials-section blockquote {
+    background: #fff;
+    border-radius: 0.7rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    padding: 1rem 1.5rem;
+    margin: 1rem 0;
+    display: inline-block;
+}
+.cta-section {
+    text-align: center;
+    margin: 2rem 0 3rem 0;
+}
+.cta-btn {
+    padding: 0.8rem 2.2rem;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 2rem;
+    background: var(--primary);
+    color: #fff;
+    font-weight: 700;
+    box-shadow: 0 4px 16px var(--shadow);
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+.cta-btn:hover {
+    background: var(--primary-dark);
+    transform: scale(1.05);
+}
+#scrollTopBtn {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 100;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    font-size: 1.5rem;
+    box-shadow: 0 2px 8px var(--shadow);
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+#scrollTopBtn.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 200;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: auto;
+    background: rgba(0,0,0,0.4);
+    justify-content: center;
+    align-items: center;
+}
+.modal-content {
+    background: #fff;
+    margin: 10% auto;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 8px 32px var(--shadow);
+    max-width: 400px;
+    position: relative;
+    animation: fadeIn 0.5s;
+}
+.close-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 1.5rem;
+    color: var(--primary);
+    cursor: pointer;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+@media (max-width: 900px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    .header h1 {
+        font-size: 2rem;
+    }
+    .service-card {
+        min-height: 220px;
+        padding: 1.2rem 1rem;
+    }
+}

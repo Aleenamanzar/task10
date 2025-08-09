@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Our Services</h1>
+        <p class="subtitle">Discover how we help interns grow and succeed</p>
+    </header>
+    <main>
+        <section class="services-section">
+            <div class="services-grid">
+                <!-- Service Cards -->
+                <div class="service-card" data-service="webdev">
+                    <div class="card-icon"><i class="fas fa-code"></i></div>
+                    <h2>Web Development</h2>
+                    <p>Build modern, scalable websites and web apps.</p>
+                    <button class="learn-more">Learn More</button>
+                </div>
+                <div class="service-card" data-service="uiux">
+                    <div class="card-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h2>UI/UX Design</h2>
+                    <p>Design intuitive and engaging user experiences.</p>
+                    <button class="learn-more">Learn More</button>
+                </div>
+                <div class="service-card" data-service="marketing">
+                    <div class="card-icon"><i class="fas fa-bullhorn"></i></div>
+                    <h2>Digital Marketing</h2>
+                    <p>Promote brands with effective online strategies.</p>
+                    <button class="learn-more">Learn More</button>
+                </div>
+                <div class="service-card" data-service="data">
+                    <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                    <h2>Data Analysis</h2>
+                    <p>Turn data into actionable business insights.</p>
+                    <button class="learn-more">Learn More</button>
+                </div>
+                <div class="service-card" data-service="support">
+                    <div class="card-icon"><i class="fas fa-headset"></i></div>
+                    <h2>Technical Support</h2>
+                    <p>Assist users and solve technical challenges.</p>
+                    <button class="learn-more">Learn More</button>
+                </div>
+                <div class="service-card" data-service="content">
+                    <div class="card-icon"><i class="fas fa-pen-nib"></i></div>
+                    <h2>Content Creation</h2>
+                    <p>Craft compelling articles and social posts.</p>
+                    <button class="learn-more">Learn More</button>
+                </div>
+            </div>
+        </section>
+        <section class="testimonials-section">
+            <blockquote>“This internship helped me launch my career!” – Alex</blockquote>
+            <blockquote>“Supportive mentors and real-world projects.” – Priya</blockquote>
+        </section>
+        <section class="cta-section">
+            <button class="cta-btn">Apply Now</button>
+        </section>
+        <button id="scrollTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+    </main>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+    <script src="assets/script.js"></script>
+</body>
+</html>
